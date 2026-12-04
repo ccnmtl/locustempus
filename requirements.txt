@@ -34,7 +34,7 @@ chardet==7.7.0  # requests
 idna==3.20  # requests
 certifi==2026.11.20  # requests
 requests==2.34.0
-astroid==4.3.0
+astroid==4.4.0
 wrapt==2.5.0
 lazy-object-proxy==1.13.0
 pylint==4.1.1
