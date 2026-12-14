@@ -37,7 +37,7 @@ requests==2.34.0
 astroid==4.4.1
 wrapt==2.5.0
 lazy-object-proxy==1.13.0
-pylint==4.1.1
+pylint==4.2.0
 six==1.17.0
 faker==40.69.0  # factory_boy
 factory_boy==3.3.0
