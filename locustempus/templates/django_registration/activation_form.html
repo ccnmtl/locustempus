@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Account activation{% endblock %}
+
+{% block content %}
+<h2 class="pagetitle signuptitle">Account Activation</h2>
+
+{% if activation_error %}
+    <div class="alert alert-danger" role="alert">{{ activation_error.message }}</div>
+{% elif form.errors %}
+    <div class="alert alert-danger" role="alert">{{ form.activation_key.errors.0 }}</div>
+{% elif form.activation_key.value %}
+    <form method="post" action="{% url "django_registration_activate" %}">
+        {% csrf_token %}
+        {{ form.activation_key.as_hidden }}
+        <p>Click the button below to finish activating your account.</p>
+        <button type="submit" class="lt-button lt-button--priority">
+            <span class="lt-button__label">Activate my account</span>
+        </button>
+    </form>
+{% else %}
+    <p>This activation link is incomplete. Please use the link in your activation email.</p>
+{% endif %}
+{% endblock %}
